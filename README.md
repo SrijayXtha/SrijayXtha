@@ -21,9 +21,9 @@ Currently developing **TourMate** — a guide booking & safety platform for tour
 
 | Project | Description | Tech |
 |---|---|---|
-| [TourMate](link-to-repo) | Guide booking & safety app for tourists in Nepal with SOS, incident reporting & hotel booking | React Native, Node.js, PostgreSQL |
-| [TableTapster](link-to-repo) | Restaurant admin panel with real-time dashboard, CRUD management & WebSocket updates | React.js, Redux Toolkit, Tailwind CSS |
-| [Weather App](link-to-repo) | Live weather app using OpenWeatherMap API with responsive design | HTML, CSS, JavaScript |
+| [TourMate — Frontend](https://github.com/SrijayXtha/TourMateFrontEnd) | React Native frontend for the tourism app | React Native, OpenStreetMap |
+| [TourMate — Backend](https://github.com/SrijayXtha/TourMateBackend) | REST API, database & auth for TourMate | Node.js, PostgreSQL, JWT |
+| [TableTapster](https://github.com/TeamB-Test/FrontEndDashboard) | Restaurant admin panel with real-time dashboard, CRUD management & WebSocket updates | React.js, Redux Toolkit, Tailwind CSS |
 
 ---
 
